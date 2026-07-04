@@ -1,1 +1,3 @@
 # looyiha
+# ism
+nurshodbek
